@@ -1,0 +1,30 @@
+[project]
+name = "Invoice_Extraction_API"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ayman Dihaz", email = "aymansdihaz@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "docling>=2.159.1",
+    "fastapi[standard]>=0.167.0",
+    "google>=3.0.0",
+    "google-genai>=3.9.0",
+    "ipywidgets>=8.1.9",
+    "jsonschema>=4.26.0",
+    "pymupdf>=2.2",
+    "pytest>=9.2.0",
+]
+
+[tool.uv.build-backend]
+module-name = "extractor"
+module-root = "src"
+
+[project.scripts]
+Invoice_Extraction_API = "extractor:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
